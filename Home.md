@@ -1,5 +1,5 @@
 Welcome to the PowerAutomate wiki!
 
-# Power Automate with Group Mail
+# Power Automate with Sharepoint Users Group
 1. Create a new Sharepoint Users Group
 2. Create a Flow to fetch the Emails from that Sharepoint Users Group
