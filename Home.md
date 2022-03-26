@@ -13,3 +13,8 @@ Welcome to the PowerAutomate wiki!
 # Power Automate - Get Team Users
 1. Create a flow
 2. Get users from MS Teams
+
+#Power Automate - Copy List Data
+1. Create a new list
+2. Create a flow
+2. Get data from the old list into the new list
