@@ -10,6 +10,6 @@ Welcome to the PowerAutomate wiki!
 1. Create a new Sharepoint list
 2. Create a Flow to fetch the Emails from that Sharepoint List
 
-# Power Automate - Get Users
+# Power Automate - Get Team Users
 1. Create a flow
 2. Get users from MS Teams
