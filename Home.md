@@ -18,3 +18,7 @@ Welcome to the PowerAutomate wiki!
 1. Create a new list
 2. Create a flow
 2. Get data from the old list into the new list
+
+# Power Automate - Get Emails from Excel
+1. Get Excel with a table
+2. Create Flow to get people from Excel
