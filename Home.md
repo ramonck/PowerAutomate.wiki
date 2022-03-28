@@ -22,3 +22,8 @@ Welcome to the PowerAutomate wiki!
 # Power Automate - Get Emails from Excel
 1. Get Excel with a table
 2. Create Flow to get people from Excel
+
+# Power Automate - Get Sharepoint Site Users
+1. Create a flow
+2. Get users from Sharepoint Site
+3. Filter out trash entries
