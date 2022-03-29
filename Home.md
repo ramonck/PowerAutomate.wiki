@@ -32,3 +32,9 @@ Welcome to the PowerAutomate wiki!
 1. Create a Custom List
 2. Add versions to Item
 3. Create Flow get versions in Power Automate
+
+# Power Automate - Grant Permissions
+1. Understand how permissions work in Sharepoint
+2. Work with previous custom level permission group
+3. Use Power Automate to get roles
+4. Going to grant permissions using group
