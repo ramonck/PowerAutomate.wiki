@@ -27,3 +27,8 @@ Welcome to the PowerAutomate wiki!
 1. Create a flow
 2. Get users from Sharepoint Site
 3. Filter out trash entries
+
+# Power Automate - Get Versions
+1. Create a Custom List
+2. Add versions to Item
+3. Create Flow get versions in Power Automate
