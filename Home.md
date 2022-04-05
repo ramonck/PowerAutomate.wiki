@@ -38,3 +38,8 @@ Welcome to the PowerAutomate wiki!
 2. Work with previous custom level permission group
 3. Use Power Automate to get roles
 4. Going to grant permissions using group
+
+# Power Automate - Create PDF
+1. Create a html page using word editor.
+2. Create Power Automate to process the html into pdf.
+3. Store the PDF in a Sharepoint library.
