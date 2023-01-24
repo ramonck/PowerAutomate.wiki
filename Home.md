@@ -43,3 +43,8 @@ Welcome to the PowerAutomate wiki!
 1. Create a html page using word editor.
 2. Create Power Automate to process the html into pdf.
 3. Store the PDF in a Sharepoint library.
+
+# Power Automate - Get Sharepoint List Permissions
+1. Open Sharepoint and find a list to get permissions from.
+2. Create Power Automate to get permissions
+3. Analyze JSON structure.
